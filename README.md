@@ -3,7 +3,7 @@
 A dated, official and public-source contact reference for preparing individualized civic correspondence. The included contacts were identified during the December 28, 2026 outreach effort. This is a historical reference, **not an automated mailing list**.
 
 **Snapshot:** December 28, 2026 · 119th Congress  
-**Coverage:** 467 official contact routes (387 House, 80 Senate) across 460 offices; 23 office-designated redirects and 6 independently sourced replacements are identified in dedicated CSV subsets.
+**Coverage:** 473 official contact routes (393 House, 80 Senate) across 466 offices; 23 office-designated redirects and 6 independently sourced replacements are identified in dedicated CSV subsets.
 
 The CSVs contain official work email addresses supported by published sources or explicitly designated for general or relevant legislative correspondence in official office routing responses. Role information is corroborated against an office or public record. They exclude personal addresses, private correspondence, urgent-only referrals, casework-only addresses, unverified addresses, known failed routes and delivery logs. A route with no known failure does not establish present employment, successful receipt or a human response.
 
