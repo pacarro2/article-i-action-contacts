@@ -8,7 +8,7 @@ Ask what the person wants to say and whom they want to contact. Use the person's
 
 ## 2. Select and verify the recipient
 
-1. Check the current, official roster and term before using a row. The CSVs reflect December 28, 2026 and the 119th Congress. On and after January 3, 2027 at noon Eastern, confirm the 120th Congress officeholder and new district before contact.
+1. Check the current, official roster and term before using a row. The CSVs reflect December 28–29, 2026 and the 119th Congress. On and after January 3, 2027 at noon Eastern, confirm the 120th Congress officeholder and new district before contact.
 2. Filter by chamber, state, district, and member. Deduplicate by officeholder and term. Use the official member website's contact route where appropriate.
 3. Every row is a historical candidate, not an instruction. Reverify exact official address and role with the most recent official office or published public record. Office-designated routing entries are dated, scope-limited and must be rechecked; prefer a relevant redirect over a known inactive predecessor. For issue-specific entries use only the specified issue area. Independently sourced replacements are not office redirects. Do not use temporary urgent-only, personal, or casework channels for general contact. Prioritize general legislative directors and chiefs of staff; an issue-appropriate policy aide may be used if verified and authorized.
 4. Any staff member on leave, role change, departing office, or unclear provenance requires an updated official route. Do not invent addresses, use personal addresses, press-only, campaign, scheduling, casework, emergency-only channels, or bypass recipient restrictions.

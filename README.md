@@ -1,9 +1,9 @@
 # Article I Action — congressional contact dataset
 
-A dated, official and public-source contact reference for preparing individualized civic correspondence. The included contacts were identified during the December 28, 2026 outreach effort. This is a historical reference, **not an automated mailing list**.
+A dated, official and public-source contact reference for preparing individualized civic correspondence. The included contacts were identified during the December 28–29, 2026 outreach effort. This is a historical reference, **not an automated mailing list**.
 
-**Snapshot:** December 28, 2026 · 119th Congress  
-**Coverage:** 473 official contact routes (393 House, 80 Senate) across 466 offices; 23 office-designated redirects and 6 independently sourced replacements are identified in dedicated CSV subsets.
+**Snapshot:** December 29, 2026 · 119th Congress<br>
+**Coverage:** 475 official contact routes (395 House, 80 Senate) across 468 offices; 23 office-designated redirects and 7 independently sourced replacements are identified in dedicated CSV subsets.
 
 The CSVs contain official work email addresses supported by published sources or explicitly designated for general or relevant legislative correspondence in official office routing responses. Role information is corroborated against an office or public record. They exclude personal addresses, private correspondence, urgent-only referrals, casework-only addresses, unverified addresses, known failed routes and delivery logs. A route with no known failure does not establish present employment, successful receipt or a human response.
 
